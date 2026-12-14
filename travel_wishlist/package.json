@@ -1,0 +1,13 @@
+{
+  "name": "travel-wishlist",
+  "version": "1.0.0",
+  "description": "Travel Wishlist - Node.js server without frameworks",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "license": "ISC"
+}
